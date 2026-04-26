@@ -1,0 +1,21 @@
+.navbar{
+    /*para ficar sempre colada ao topo mesmo fazendo scroll*/
+    position:sticky;
+    top: 0;
+    /*Garante que fica em cima de tudo*/
+    z-index: 100;
+    /*Fundo semitransparente com efeito vidro desfocado*/
+    background-color: rgba(15, 17, 23, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); /*serve pra safari.. realmente valido?*/
+    
+    /*Linha subtil embaixo*/
+    border-bottom: 1px solid var(--color-border);
+}
+
+.navbar .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+}
