@@ -4,18 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Software Livre - A libertade que transforma?</title>
-    <style>
-        /* CSS VAI FICAR AQUI */
-    </style>
+    
+    <link rel="stylesheet" href="style.css"
 </head>
 
 <body>
          <header>
         <!--COMO COLOCAR TEMA ESCURO? VER -->
-            <button data-theme-toggle>🌙</button>
-
-        <nav>
-            <span class="logo"> 💻 - Software Livre -  💻 </span>
+        <nav class="navbar">
+          <div class="container">
+            <span class="navbar__logo"> 💻 - Software Livre -  💻 </span>
 
             <!--Meus links de navegação-->
             <ul>
@@ -24,6 +22,9 @@
                 <li><a href="#vantagens"> Vantagens </a></li>
                 <li><a href="#exemplos"> Exemplos </a></li>
             </ul>
+
+             <button class="btn-theme-toggle" data-theme-toggle>🌙</button>
+          </div>
         </nav>
          <!--NAVBAR - barra de navegação no topo fica aqui-->
      </header>
@@ -31,9 +32,9 @@
      <main>
 
         <section class="hero">
-        <p class="hero_eyebrow"> A liberdade do Software de código aberto </p>
-        <h1 class="hero_title_h1"> E se o código <br/> fosse de todos? </h1>
-        <p class="hero_subtitle">
+        <p class="hero__eyebrow"> A liberdade do Software de código aberto </p>
+        <h1 class="hero__title_h1"> E se o código <br/> fosse de todos? </h1>
+        <p class="hero__subtitle">
                 Importância da utilização de software livre e de código aberto nas instituições
         </p>
         <a href="#conceitos" class="hero_bnt_explorer"> Descubra mais ⬇️</a>
@@ -43,7 +44,7 @@
             <div class="container">
                 <h2> O que é o Software livre ou Open souce ? </h2>
 
-                <div class="conceitos_grid">
+                <div class="conceitos__grid">
                     <p> COLOCO UM TEXTO BEM AQUI !</p>
                     <p> OUTRO PARAGRÁFO AQUI </p>
                 </div>
@@ -59,9 +60,9 @@
          <div class="container">
             <h2> Software livre ou Propietário? </h2>
 
-            <div class="comparativos_grid">
+            <div class="comparativos__grid">
 
-                <article class="card_livre">
+                <article class="card__livre">
                     <h3>  Software Livre </h3>
                     <ul>
                         <li>-  Código-fonte público </li>
@@ -71,7 +72,7 @@
                     </ul>
                 </article>
 
-                <article class="card_propietário">
+                <article class="card__propietário">
                     <h3>  Software Proprietário </h3>
                     <ul>
                         <li> Código fechado</li>

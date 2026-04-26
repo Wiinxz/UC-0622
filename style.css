@@ -20,3 +20,14 @@
     height: 64px;
 
 }
+
+.navbar__logo{
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--text-lg);
+    color: var(--color-text);
+}
+
+.navbar__links{
+    
+}
