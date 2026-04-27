@@ -1,33 +1,414 @@
-.navbar{
-    /*para ficar sempre colada ao topo mesmo fazendo scroll*/
-    position:sticky;
-    top: 0;
-    /*Garante que fica em cima de tudo*/
-    z-index: 100;
-    /*Fundo semitransparente com efeito vidro desfocado*/
-    background-color: rgba(15, 17, 23, 0.8);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px); /*serve pra safari.. realmente valido?*/
-    
-    /*Linha subtil embaixo*/
-    border-bottom: 1px solid var(--color-border);
+/* ---- Estilo geral ---- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #222;
 }
 
-.navbar .container{
+/* ---- Cabeçalho / navbar ---- */
+header {
+  background-color: #1a5276;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+header h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Botão modo escuro ---- */
+#btnModo {
+  background-color: white;
+  color: #1a5276;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 15px;
+}
+
+#btnModo:hover {
+  background-color: #d0e8ff;
+}
+
+/* ---- Modo escuro ---- */
+body.escuro {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+body.escuro header {
+  background-color: #0d2137;
+}
+
+body.escuro section {
+  background-color: #16213e;
+  border-color: #444;
+}
+
+body.escuro .card {
+  background-color: #0f3460;
+  border-color: #2255aa;
+  color: #e0e0e0;
+}
+
+body.escuro footer {
+  background-color: #0d2137;
+}
+
+body.escuro tr:hover {
+  background-color: #1a3a5e;
+}
+
+/* ---- Hero (primeira área) ---- */
+#inicio {
+  background-color: #2e86c1;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#inicio h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+#inicio p {
+  font-size: 17px;
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+}
+
+#inicio button {
+  background-color: white;
+  color: #2e86c1;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#inicio button:hover {
+  background-color: #d6eaf8;
+}
+
+/* ---- Sections ---- */
+section {
+  background-color: white;
+  margin: 20px auto;
+  max-width: 900px;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+section h2 {
+  color: #1a5276;
+  margin-top: 0;
+  border-bottom: 2px solid #2e86c1;
+  padding-bottom: 8px;
+}
+
+/* ---- Cards com flex ---- */
+.grid-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #eaf4fc;
+  border: 1px solid #aed6f1;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1 1 200px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background-color: #d6eaf8;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #1a5276;
+}
+
+/* ---- Tabela comparativa ---- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background-color: #1a5276;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #eaf4fc;
+}
+
+/* ---- Botões de filtro ---- */
+.filtros {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.filtros button {
+  padding: 8px 16px;
+  border: 2px solid #2e86c1;
+  background-color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.filtros button:hover,
+.filtros button.ativo {
+  background-color: #2e86c1;
+  color: white;
+}
+
+/* ---- Imagem ---- */
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+/* ---- Prós e Contras ---- */
+.pros-contras {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.pros, .contras {
+  flex: 1 1 200px;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.pros {
+  background-color: #d5f5e3;
+  border-left: 4px solid #27ae60;
+}
+
+.contras {
+  background-color: #fadbd8;
+  border-left: 4px solid #e74c3c;
+}
+
+.pros h3 { color: #1e8449; margin-top: 0; }
+.contras h3 { color: #c0392b; margin-top: 0; }
+.pros li, .contras li { margin-bottom: 6px; }
+
+/* ---- Formulário quiz ---- */
+.quiz-pergunta {
+  margin-bottom: 20px;
+}
+
+.quiz-pergunta p {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.quiz-pergunta label {
+  display: block;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+#btnVerificar {
+  background-color: #1a5276;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+#btnVerificar:hover {
+  background-color: #2e86c1;
+}
+
+#resultado-quiz {
+  margin-top: 15px;
+  font-size: 17px;
+  font-weight: bold;
+  display: none;
+}
+
+/* ---- Modal ---- */
+#overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+}
+
+#overlay.aberto {
+  display: flex;
+}
+
+#modal {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+}
+
+#modal h3 {
+  margin-top: 0;
+  color: #1a5276;
+}
+
+#btnFecharModal {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+#btnFecharModal:hover {
+  background-color: #c0392b;
+}
+
+/* ---- Botão info nos exemplos ---- */
+.btn-info {
+  background-color: #2e86c1;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.btn-info:hover {
+  background-color: #1a5276;
+}
+
+/* ---- Lista dinâmica ---- */
+#lista-factos {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+#lista-factos li {
+  background-color: #eaf4fc;
+  border-left: 4px solid #2e86c1;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateX(-10px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+#btnAdicionarFacto {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+#btnAdicionarFacto:hover {
+  background-color: #1e8449;
+}
+
+/* ---- Footer ---- */
+footer {
+  background-color: #1a5276;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* ---- Media query para telemóvel ---- */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 64px;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
 
-}
+  nav a {
+    margin-left: 0;
+  }
 
-.navbar__logo{
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: var(--text-lg);
-    color: var(--color-text);
-}
+  #inicio h2 {
+    font-size: 24px;
+  }
 
-.navbar__links{
-    
+  section {
+    margin: 10px;
+    padding: 20px;
+  }
 }

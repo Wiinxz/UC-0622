@@ -1,271 +1,404 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Software Livre - A libertade que transforma?</title>
-    
-    <link rel="stylesheet" href="style.css"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Software Livre nas Instituições </title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-         <header>
-        <!--COMO COLOCAR TEMA ESCURO? VER -->
-        <nav class="navbar">
-          <div class="container">
-            <span class="navbar__logo"> 💻 - Software Livre -  💻 </span>
 
-            <!--Meus links de navegação-->
-            <ul>
-                <li><a href="#conceitos"> Conceito </a></li>
-                <li><a href="#comparativos"> Comparativos </a></li>
-                <li><a href="#vantagens"> Vantagens </a></li>
-                <li><a href="#exemplos"> Exemplos </a></li>
-            </ul>
-
-             <button class="btn-theme-toggle" data-theme-toggle>🌙</button>
-          </div>
-        </nav>
-         <!--NAVBAR - barra de navegação no topo fica aqui-->
-     </header>
-
-     <main>
-
-        <section class="hero">
-        <p class="hero__eyebrow"> A liberdade do Software de código aberto </p>
-        <h1 class="hero__title_h1"> E se o código <br/> fosse de todos? </h1>
-        <p class="hero__subtitle">
-                Importância da utilização de software livre e de código aberto nas instituições
-        </p>
-        <a href="#conceitos" class="hero_bnt_explorer"> Descubra mais ⬇️</a>
-        </section>
-
-        <section id="conceitos">
-            <div class="container">
-                <h2> O que é o Software livre ou Open souce ? </h2>
-
-                <div class="conceitos__grid">
-                    <p> COLOCO UM TEXTO BEM AQUI !</p>
-                    <p> OUTRO PARAGRÁFO AQUI </p>
-                </div>
-
-                 <div>
-                  <p style="font-size: 5rem; text-align: center;"> uma imagem talvez? 💻 </p>
-                 </div>
-            </div>
-        </section>
-
-        <section id="comparativos">
-
-         <div class="container">
-            <h2> Software livre ou Propietário? </h2>
-
-            <div class="comparativos__grid">
-
-                <article class="card__livre">
-                    <h3>  Software Livre </h3>
-                    <ul>
-                        <li>-  Código-fonte público </li>
-                        <li>-  Livre para modificar </li>
-                        <li>-  Sem custo de licença </li>
-                        <li>-  Comunidade global </li>
-                    </ul>
-                </article>
-
-                <article class="card__propietário">
-                    <h3>  Software Proprietário </h3>
-                    <ul>
-                        <li> Código fechado</li>
-                        <li> Proibido modificar</li>
-                        <li> Licenças pagas</li>
-                        <li> Depende do fornecedor</li>
-                    </ul>
-                </article>
-                <!--CONTINUAR SECCAO 9-->
-
-            </div>
-         </div>
-        </section>
-
-        <section id="vantagens">
-            <div class="container">
-
-                <h2> Porque adotar o Software livre ?? </h2>
-
-                <!--Botoes da de tab aqui-->
-             <div class="tabs-nav">
-                <button class="tab-btn-activate" aria-controls="tab-transparencia">
-                    Transparencia
-                </button>
-                <button class="tab-btn" aria-controls="tab-seguranca">
-                    Segurança
-                </button>
-                <button class="tab-btn" aria-controls="tab-controlo">
-                    Controlo
-                </button>
-                <button class="tab-btn" aria-controls="tab-custo">
-                    Custo
-                </button>
-             </div>
-
-             <!--Controle das tabs aqui-->
-             <div class="tab-painel-active" id="tab-transparencia">
-                <h3> Transparência </h3>
-                <p> O código pode ser auditado por qualquer pessoa </p>
-             </div>
-
-             <div class="tab-painel" id="tab-seguranca">
-                <h3> Segurança </h3>
-                <p> Vulnerabilidade são encontradas e corrigidas pela comunidade...</p>
-             </div>
-
-             <div class="tab-painel" id="tab-controlo">
-                <h3> Controlo </h3>
-                <p> As instituições são depedem de um formecedor externo...</p>
-            </div>
-
-            <div class="tab-painel" id="tab-custo">
-                <h3> Redução de Custos </h3>
-                <p> Sem licenciamento caro, mais orçamento para o que importa... </p>
-            </div>
-
-            </div>
-        </section>
-
-        <section id="exemplos">
-            <div class="container">
-
-                <h2> Exemplos de Software Open Source </h2>
-
-                <div class="galeria-grid">
+<!-- ============================
+     CABEÇALHO / NAVBAR
+============================= -->
+<header>
+  <h1>Software Livre - Hosana Guimarães</h1>
+  <nav>
+    <a href="#conceitos">Conceitos</a>
+    <a href="#comparativos">Comparativos</a>
+    <a href="#vantagens">Vantagens</a>
+    <a href="#exemplos">Exemplos</a>
+    <a href="#wordpress">WordPress</a>
+    <a href="#quiz">Quiz</a>
+    <button id="btnModo" onclick="alterarModo()">🌙 Modo Escuro</button>
+  </nav>
+</header>
 
 
-                    <div class="flip-card">
-                     <div class="flip-card-inner">
+<!-- ============================
+     HERO (área inicial)
+============================= -->
+<div id="inicio">
+  <h2>E se o código fosse de todos?</h2>
+  <p>Descobre a importância do software livre e de código aberto nas instituições.</p>
+  <button onclick="document.getElementById('conceitos').scrollIntoView({behavior:'smooth'})">
+    Saber mais ↓
+  </button>
+</div>
 
 
-                        <div class="flip-card-front">
-                            <span> ! </span>
-                            <h3> Wordpress 1 </h3>
-                            <small> Wordpress frente </small>
-                        </div>
+<!-- ============================
+     CONCEITOS
+============================= -->
+<section id="conceitos">
+  <h2>➳ O que é Software Livre?</h2>
+  <p>
+      Software livre é qualquer programa que respeita a liberdade do utilizador para o usar,
+    estudar, modificar e partilhar. A <strong>Free Software Foundation</strong> define
+    4 liberdades essenciais:
+  </p>
 
-                        <div class="flip-card-back">
-                            <h3> Wordpress 1 </h3>
-                            <p> Wordpress tras </p>
-                        </div>
-                     </div>
-
-                    </div>
-
-                    <div class="flip-card">
-                     <div class="flip-card-inner">
-
-
-                        <div class="flip-card-front">
-                            <span> ! </span>
-                            <h3> Wordpress 2 </h3>
-                            <small> Wordpress frente </small>
-                        </div>
-
-                        <div class="flip-card-back">
-                            <h3> Wordpress 2 </h3>
-                            <p> Wordpress trás </p>
-                        </div>
-                     </div>
-
-                    </div>
-
-                    <div class="flip-card">
-                     <div class="flip-card-inner">
+  <div class="grid-cards">
+    <div class="card">
+      <h3>✦ Liberdade </h3>
+      <p>Usar o programa para qualquer fim, sem restrições.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Liberdade </h3>
+      <p>Estudar e modificar o programa. Para isso é preciso acesso ao código fonte.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Liberdade </h3>
+      <p>Distribuir cópias do programa para ajudar outras pessoas.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Liberdade </h3>
+      <p>Distribuir versões melhoradas para benefício de toda a comunidade.</p>
+    </div>
+  </div>
+</section>
 
 
-                        <div class="flip-card-front">
-                            <span> ! </span>
-                            <h3> Wordpress 3 </h3>
-                            <small> Wordpress frente </small>
-                        </div>
+<!-- ============================
+     COMPARATIVOS
+============================= -->
+<section id="comparativos">
+  <h2>➳ Software Livre vs Proprietário </h2>
+  <p>Carrega nos botões para ver a comparação por categoria:</p>
 
-                        <div class="flip-card-back">
-                            <h3> Wordpress 3 </h3>
-                            <p> Wordpress trás </p>
-                        </div>
-                     </div>
+  <div class="filtros">
+    <button class="ativo" onclick="mostrarTabela('custos', this)">Custos</button>
+    <button onclick="mostrarTabela('seguranca', this)">Segurança</button>
+    <button onclick="mostrarTabela('suporte', this)">Suporte</button>
+  </div>
 
-                    </div>
+  <!-- Tabela Custos -->
+  <div id="tabela-custos">
+    <table>
+      <tr><th>Critério</th><th>Software Livre</th><th>Software Proprietário</th></tr>
+      <tr><td>Licença</td><td>√ Gratuita</td><td>✕ Paga (por utilizador)</td></tr>
+      <tr><td>Personalização</td><td>√ Total</td><td>✕ Muito limitada</td></tr>
+      <tr><td>Custo de manutenção</td><td>√ Baixo</td><td>✕ Contratos de suporte caros</td></tr>
+    </table>
+  </div>
 
-                    <div class="flip-card">
-                     <div class="flip-card-inner">
+  <!-- Tabela Segurança (escondida) -->
+  <div id="tabela-seguranca" style="display:none">
+    <table>
+      <tr><th>Critério</th><th>Software Livre</th><th>Software Proprietário</th></tr>
+      <tr><td>Código visível</td><td>√ Sim (auditável por todos)</td><td>✕  Não (caixa negra)</td></tr>
+      <tr><td>Correção de erros</td><td>√ Rápida (comunidade global)</td><td>✕  Depende do fabricante</td></tr>
+      <tr><td>Dependência</td><td>√ Sem lock-in</td><td>✕  Alta dependência</td></tr>
+    </table>
+  </div>
+
+  <!-- Tabela Suporte (escondida) -->
+  <div id="tabela-suporte" style="display:none">
+    <table>
+      <tr><th>Critério</th><th>Software Livre</th><th>Software Proprietário</th></tr>
+      <tr><td>Fóruns e comunidade</td><td> √ Global e muito ativa</td><td>✕  Restrita ao produto</td></tr>
+      <tr><td>Documentação</td><td> √ Abundante e gratuita</td><td> Oficial mas muitas vezes paga</td></tr>
+      <tr><td>Atualizações</td><td> √Frequentes e gratuitas</td><td>✕  Definidas pelo fabricante</td></tr>
+    </table>
+  </div>
+</section>
 
 
-                        <div class="flip-card-front">
-                            <span> ! </span>
-                            <h3> Wordpress 4 </h3>
-                            <small> Wordpress frente </small>
-                        </div>
+<!-- ============================
+     VANTAGENS
+============================= -->
+<section id="vantagens">
+  <h2>➳ Vantagens para as Instituições</h2>
+  <p>Principais razões pelas quais escolas, câmaras e hospitais adotam software livre:</p>
 
-                        <div class="flip-card-back">
-                            <h3> Wordpress 4 </h3>
-                            <p> Wordpress trás </p>
-                        </div>
-                     </div>
+  <div class="grid-cards">
+    <div class="card">
+      <h3>✦ Poupança</h3>
+      <p>Sem licenças pagas, a instituição pode poupar muitos euros por ano.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Segurança</h3>
+      <p>O código é público e pode ser auditado por qualquer programador.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Flexibilidade</h3>
+      <p>Podes adaptar o software às necessidades da tua instituição.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Independência</h3>
+      <p>A instituição não fica presa a um único fornecedor de software.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Formação</h3>
+      <p>Aceder ao código fonte é uma excelente ferramenta de aprendizagem.</p>
+    </div>
+    <div class="card">
+      <h3>✦ Comunidade</h3>
+      <p>Há sempre alguém na comunidade disposto a ajudar gratuitamente.</p>
+    </div>
+  </div>
+</section>
 
-                    </div>
 
-                </div>
-            </div>
-        </section>
+<!-- ============================
+     EXEMPLOS
+============================= -->
+<section id="exemplos">
+  <h2>➳ Exemplos de Software de Código Aberto</h2>
+  <p>Clica em "Saber mais" para veres um resumo de cada software:</p>
+
+  <div class="grid-cards">
+    <div class="card">
+      <h3>✦ Linux</h3>
+      <p>Sistema operativo usado em servidores e smartphones (Android).</p>
+      <br>
+      <button class="btn-info" onclick="abrirModal('linux')">Saber mais</button>
+    </div>
+    <div class="card">
+      <h3>✦ Firefox</h3>
+      <p>Navegador web gratuito e focado na privacidade dos utilizadores.</p>
+      <br>
+      <button class="btn-info" onclick="abrirModal('firefox')">Saber mais</button>
+    </div>
+    <div class="card">
+      <h3>✦ LibreOffice</h3>
+      <p>Suite de escritório completa, alternativa ao Microsoft Office.</p>
+      <br>
+      <button class="btn-info" onclick="abrirModal('libreoffice')">Saber mais</button>
+    </div>
+    <div class="card">
+      <h3>✦ WordPress</h3>
+      <p>Plataforma usada em 43% dos sites do mundo inteiro.</p>
+      <br>
+      <button class="btn-info" onclick="document.getElementById('wordpress').scrollIntoView({behavior:'smooth'})">Ver secção ↓</button>
+    </div>
+  </div>
+
+  <!-- Lista de factos criada dinamicamente com JavaScript -->
+  <br>
+  <h3> Factos interessantes sobre Software Livre</h3>
+  <ul id="lista-factos"></ul>
+  <button id="btnAdicionarFacto" onclick="adicionarFacto()">➕ Mostrar próximo facto</button>
+</section>
 
 
-     </main>
+<!-- ============================
+     WORDPRESS
+============================= -->
+<section id="wordpress">
+  <h2>➳ WordPress — Em Destaque</h2>
 
-     <footer>
+  <!-- Imagem do WordPress -->
+  <img
+    src="https://ten-percent.co.uk/wp-content/uploads/2011/06/wordpresslogo-500x350.png"
+    alt="Logo do WordPress"
+    style="width:100px; float:right; margin-left:20px;"
+  >
 
-        <div class="container">
+  <!-- Botões para mudar o conteúdo -->
+  <div class="filtros" style="clear:none; margin-top:10px;">
+    <button class="ativo" onclick="mostrarInfoWP('historia', this)">📖 História</button>
+    <button onclick="mostrarInfoWP('comunidade', this)"> Comunidade</button>
+    <button onclick="mostrarInfoWP('importancia', this)"> Importância</button>
+    <button onclick="mostrarInfoWP('proscontras', this)"> Prós e Contras</button>
+  </div>
 
-            <div class="footer-grid">
+  <!-- Conteúdo: História -->
+  <div id="wp-historia">
+    <h3> Como surgiu o WordPress? </h3>
+    <p>
+      Em <strong>2001</strong>, Michel Valdrighi criou uma plataforma chamada <em> b2/cafelog </em>.
+      Quando ele deixou de a desenvolver, dois utilizadores chamados
+      <strong>Matt Mullenweg</strong> e <strong>Mike Little</strong> decidiram continuar o projeto.
+    </p>
+    <p>
+      Em <strong>27 de maio de 2003</strong>, foi lançado o <strong>WordPress 0.70</strong>.
+      O objetivo era simples: criar uma plataforma fácil de usar para qualquer pessoa publicar conteúdo na web.
+    </p>
+    <p>
+      Cada versão do WordPress é nomeada em homenagem a um músico de jazz —
+      uma tradição que mostra o lado criativo e colaborativo do projeto.
+    </p>
+    <table style="margin-top:15px">
+      <tr><th>Ano</th><th>Acontecimento</th></tr>
+      <tr><td>2003</td><td>Lançamento do WordPress 0.70 por Matt Mullenweg e Mike Little</td></tr>
+      <tr><td>2004</td><td>Criação do sistema de plugins</td></tr>
+      <tr><td>2005</td><td>Lançamento do WordPress.com e do sistema de temas</td></tr>
+      <tr><td>2018</td><td>Novo editor de blocos chamado Gutenberg</td></tr>
+      <tr><td>2024</td><td>43% de todos os websites do mundo usam WordPress</td></tr>
+    </table>
+  </div>
 
-             <div>
-                <h3> Sobre </h3>
-                <p> Trabalho realizado em UC - 0622 - Criar aplicações em HTML5 </p>
-             </div>
+  <!-- Conteúdo: Comunidade (escondido) -->
+  <div id="wp-comunidade" style="display:none">
+    <h3> A comunidade WordPress</h3>
+    <p>
+      A comunidade WordPress é uma das maiores do mundo open source.
+      É organizada pela <strong>WordPress Foundation</strong>, uma organização sem fins lucrativos
+      que garante que o projeto permanece livre e independente.
+    </p>
+    <p>
+      Os <strong>WordCamps</strong> são conferências organizadas pela própria comunidade,
+      realizadas em cidades de todo o mundo, onde programadores, designers e criadores de conteúdo
+      partilham o seu conhecimento.
+    </p>
+    <div class="grid-cards">
+      <div class="card">
+        <h3>100.000+</h3>
+        <p>Contribuidores ativos no projeto</p>
+      </div>
+      <div class="card">
+        <h3>59.000+</h3>
+        <p>Plugins disponíveis gratuitamente</p>
+      </div>
+      <div class="card">
+        <h3>11.000+</h3>
+        <p>Temas gratuitos disponíveis</p>
+      </div>
+      <div class="card">
+        <h3>+200</h3>
+        <p>WordCamps realizados por ano</p>
+      </div>
+    </div>
+  </div>
 
-             <div>
-                <h3> Navegação </h3>
-                <ul>
-                    <li><a href="#conceitos"> Conceitos </a></li>
-                    <li><a href="#comparativos"> Comparativo </a></li>
-                    <li><a href="#vantagens"> Vantagens </a></li>
-                    <li><a href="#exemplos"> Exemplos</a></li>
-                </ul>
-             </div>
+  <!-- Conteúdo: Importância (escondido) -->
+  <div id="wp-importancia" style="display:none">
+    <h3>Qual a importância do WordPress?</h3>
+    <p>
+      Antes do WordPress, criar um website exigia programação avançada.
+      O WordPress <strong>democratizou a criação de conteúdo digital</strong>,
+      tornando-a acessível a qualquer pessoa, mesmo sem conhecimentos técnicos.
+    </p>
+    <p>Para as instituições, o WordPress permite:</p>
+    <ul>
+      <li>Criar e gerir um website sem pagar licenças</li>
+      <li>Publicar notícias e conteúdos de forma simples</li>
+      <li>Adaptar o site com plugins para qualquer necessidade</li>
+      <li>Manter controlo total sobre os próprios dados</li>
+    </ul>
+    <div class="grid-cards" style="margin-top:15px">
+      <div class="card">
+        <h3> Educação</h3>
+        <p>Escolas usam o WordPress para criar portais e blogs escolares.</p>
+      </div>
+      <div class="card">
+        <h3> Governo</h3>
+        <p>Câmaras municipais reduzem custos com websites públicos em WordPress.</p>
+      </div>
+      <div class="card">
+        <h3>  Saúde</h3>
+        <p>Hospitais e clínicas comunicam com os doentes através do WordPress.</p>
+      </div>
+    </div>
+  </div>
 
-             <div>
-                <h3> Referencias </h3>
-                <ul>
-                    <li>
-                        <a href="https://www.gnu.org/philosophy/free-sw.html" target="_blank">
-                           GNU — O que é Software Livre?"
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://opensource.org/osd" target="_blank">
-                           Open Source Initiative"
-                        </a>
-                    </li>
-                </ul>
-             </div>
+  <!-- Conteúdo: Prós e Contras (escondido) -->
+  <div id="wp-proscontras" style="display:none">
+    <h3>Prós e Contras do WordPress</h3>
+    <div class="pros-contras">
+      <div class="pros">
+        <h3>√ Prós</h3>
+        <ul>
+          <li>Completamente gratuito e de código aberto</li>
+          <li>Muito fácil de usar</li>
+          <li>Mais de 59 000 plugins disponíveis</li>
+          <li>Grande comunidade de apoio</li>
+          <li>Bom para motores de busca (SEO)</li>
+          <li>Atualizações frequentes e gratuitas</li>
+        </ul>
+      </div>
+      <div class="contras">
+        <h3>✕ Contras</h3>
+        <ul>
+          <li>É um alvo frequente de ataques informáticos</li>
+          <li>Plugins desatualizados criam vulnerabilidades</li>
+          <li>Pode ser lento sem otimização</li>
+          <li>Alguns plugins importantes são pagos</li>
+          <li>Precisa de manutenção regular</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 
-            </div>
-            <p> &copy; 2026 — Hosana Guimarães </p>
-        </div>
-     </footer>
+</section>
 
-     <script>
-            /* COLOCO O JS AQUI ?? precisa decidir! */
 
-     </script>
+<!-- ============================
+     QUIZ
+============================= -->
+<section id="quiz">
+  <h2>➳ Quiz — Testa os teus conhecimentos</h2>
+  <p>Responde a todas as perguntas e depois carrega em "Verificar".</p>
 
+  <!-- Pergunta 1 -->
+  <div class="quiz-pergunta">
+    <p>1. Quantas liberdades fundamentais define o software livre?</p>
+    <label><input type="radio" name="p1" value="errada"> 2 liberdades</label>
+    <label><input type="radio" name="p1" value="certa"> 4 liberdades</label>
+    <label><input type="radio" name="p1" value="errada"> 6 liberdades</label>
+  </div>
+
+  <!-- Pergunta 2 -->
+  <div class="quiz-pergunta">
+    <p>2. Em que ano foi criado o WordPress?</p>
+    <label><input type="radio" name="p2" value="errada"> 1999</label>
+    <label><input type="radio" name="p2" value="errada"> 2001</label>
+    <label><input type="radio" name="p2" value="certa"> 2003</label>
+  </div>
+
+  <!-- Pergunta 3 -->
+  <div class="quiz-pergunta">
+    <p>3. O que significa "GPL"?</p>
+    <label><input type="radio" name="p3" value="errada"> Global Program License</label>
+    <label><input type="radio" name="p3" value="certa"> GNU General Public License</label>
+    <label><input type="radio" name="p3" value="errada"> General Privacy Law</label>
+  </div>
+
+  <!-- Pergunta 4 -->
+  <div class="quiz-pergunta">
+    <p>4. Qual sistema operativo usa o kernel Linux?</p>
+    <label><input type="radio" name="p4" value="errada"> Windows</label>
+    <label><input type="radio" name="p4" value="errada"> macOS</label>
+    <label><input type="radio" name="p4" value="certa"> Android</label>
+  </div>
+
+  <button id="btnVerificar" onclick="verificarQuiz()">✔️ Verificar respostas</button>
+
+  <div id="resultado-quiz"></div>
+</section>
+
+
+<!-- ============================
+     FOOTER
+============================= -->
+<footer>
+  <p><strong>Software Livre &amp; Código Aberto nas Instituições</strong></p>
+  <p>UC - 0622 - Criar aplicações em HTML5</p>
+</footer>
+
+
+<!-- ============================
+     MODAL
+============================= -->
+<div id="overlay" onclick="fecharModal()">
+  <div id="modal" onclick="event.stopPropagation()">
+    <h3 id="modal-titulo">Título</h3>
+    <p id="modal-texto">Texto aqui.</p>
+    <button id="btnFecharModal" onclick="fecharModal()">✕ Fechar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
-
 </html>
