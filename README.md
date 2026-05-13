@@ -1,4 +1,4 @@
-# Software Livre nas Instituições
+# TEMA: Software Livre nas Instituições
 
 Projeto web desenvolvido com **HTML, CSS e JavaScript puro**, sem uso de bibliotecas externas, com o objetivo de apresentar de forma interativa o tema do software livre e do código aberto nas instituições.
 
