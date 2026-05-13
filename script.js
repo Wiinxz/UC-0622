@@ -32,7 +32,7 @@ function mostrarTabela(opcao, botaoClicado) {
       break;
   }
 
-  // Atualizar o botão ativo
+  // Atualizar o botão ativo ?
   var todosBotoes = botaoClicado.parentElement.querySelectorAll("button");
   for (var i = 0; i < todosBotoes.length; i++) {
     todosBotoes[i].classList.remove("ativo");
@@ -136,7 +136,7 @@ function adicionarFacto() {
 
   factoAtual++;
 
-  // Quando já não há mais factos, desativar o botão
+  // Quando já não há mais factos, desativar o botão AQUI
   if (factoAtual >= factos.length) {
     var btn = document.getElementById("btnAdicionarFacto");
     btn.textContent = " √ Todos os factos vistos!";
